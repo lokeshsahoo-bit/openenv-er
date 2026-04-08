@@ -1,0 +1,21 @@
+name: er-resource-management
+version: 1.0
+
+observation_space:
+  waiting_patients: int
+  critical_patients: int
+  available_doctors: int
+  available_beds: int
+  time_step: int
+
+action_space:
+  treat_patients: int
+  assign_doctors: int
+  allocate_beds: int
+
+reward_range: [0.0, 1.0]
+
+tasks:
+  - easy
+  - medium
+  - hard
